@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tts-script-lint"
+version = "0.1.0"
+description = "Check and fix voiceover scripts before they go into a text-to-speech tool"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Md Nazmul Islam Khan" }]
+
+[project.scripts]
+tts-script-lint = "tts_script_lint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mdnazmulislamkhan/tts-script-lint"
+
+[tool.setuptools]
+packages = ["tts_script_lint"]
